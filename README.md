@@ -13,10 +13,10 @@ However, MIGRATE is a powerful and useful program for examining movement pattern
 
 These instructions assume that various scripts and programs are in the PATH.
 
-1. IQ-TREE
+1. IQ-TREE (https://github.com/iqtree/iqtree3)
 2. select_random_loci.sh
 3. Convert_Stacks_Fasta_to_Loci.py
-4. FASconCAT-G.pl
+4. FASconCAT-G.pl (https://github.com/PatrickKueck/FASconCAT-G)
 5. fasta2genotype2.py
 
 Note that file names may need to be changed if you are not using default outputs from STACKS.
